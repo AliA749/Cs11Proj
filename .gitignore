@@ -1,0 +1,11 @@
+# build output
+build/
+*.exe
+*.o
+
+# Qt installer log
+aqtinstall.log
+
+# the user's saved items (personal data, created at runtime)
+items.txt
+items.txt.tmp
